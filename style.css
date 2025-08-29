@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif
+}
+
+header {
+  background-color: white;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 20px 40px;
+  height: 110px; 
+}
+
+
+nav ul {
+  display: flex;
+  list-style-type: none;
+  margin-top: none;
+  margin-bottom: 18px;
+  padding: 0px;
+  gap: 30px;
+  justify-content: center;
+}
+
+nav ul li a {
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 18px;
+  color: black;
+  font-weight: bold;
+}
+
+nav {
+    grid-column: 2 / 3;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  height: auto;
+  grid-column: 1 / 2;
+  padding-left: 70px;
+  margin-top: none;
+}
+
+header .logo img {
+  width: 190px; 
+  height: auto; 
+}
+
+header p {
+    color: black;
+    justify-content: right;
+    margin-left: 150px;
+    margin-top: none;
+    margin-bottom: 18px;
+    font-weight: bold;
+    font-size: large;
+}
+
+.less #more {
+    color: whitesmoke;
+    text-shadow: 0px 0px 10px  rgb(22, 22, 22) ;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 100;
+    padding-top: 110px;
+    line-height: 90px;
+    font-size: 90px;
+}
+
+.less {
+    background-image: url(graphics/download\ 19.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+    position: relative;
+    
+
+}
+
+.less p {
+    color: white;
+    background-color: rgb(89, 125, 136);
+    font-weight: bold;
+    text-align: center;
+    padding: 25px 40px;
+    position: absolute;
+    top: none;
+    bottom: 80px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 10px;
+}
+.you img {
+  width: 700px;
+  height:auto;
+  padding: 30px 40px;
+  margin-top: -400px;
+} 
+.you #me {
+  font-size: 40px;
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-left: 800px;
+  padding: 120px 30px;
+  display: flex;
+
+}
+
+.you #lov {
+  font-size: 20px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-weight: 500;
+  color: rgb(31, 30, 30);
+  line-height: 31px;
+  margin-left: 690px;
+  padding: 40px 10px;
+  margin-top: -120px;
+  letter-spacing: 1px;
+}
+
+.you #bub {
+  font-size: 20px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-weight: 300;
+  color: rgb(128, 126, 126);
+  line-height: 33px;
+  margin-left: 700px;
+}
+
+ #music {
+  color: white;
+  margin-left: 700px;
+  font-weight: bold;
+  background-color: rgb(89, 125, 136);
+  padding: 25px 40px;
+  text-align: center;
+  border-radius: 10px;
+  position: absolute;
+  margin-top: -90px;
+}
+
+.love {
+  background-color: #D0E0E0;
+  margin: 40px 0px;
+}
+
+.love .container {
+  display: flex;
+  gap: 95px;
+  padding: 70px 160px;
+}
+
+.love .container-info h2 {
+    font-size: 25px;
+    color: rgb(37, 37, 37);
+}
+
+.love .container-info h4 {
+  font-size: 15px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: rgb(165, 162, 162);
+  line-height: 28px;
+}
+
+.love img {
+  width: 50px;
+}
+
+.love .uip #magic {
+  width: 500px;
+  height: auto;
+  margin-left: 670px;
+  margin-bottom:-190px ;
+}
+
+.love .uip h4 {
+  font-size: 15px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: rgb(165, 162, 162);
+  line-height: 34px;
+  padding: 30px 30px;
+}
+
+.graph {
+  background-color: rgb(131, 163, 168);
+  margin: 40px 0px; 
+  padding: 20px 50px;
+  display: grid;
+  grid-template-columns: repeat(3 1fr);
+  
+}
+.graph img {
+   width: 493px;
+   height: auto;
+  margin-left: 800px;
+  padding: 20px 0px;
+  margin-top: -400px;
+
+}
+
+.graph  h2 {
+  font-size: 30px;
+  font-family: cursive;
+  padding: 10px 90px;
+}
+
+.graph  h1 {
+  font-size: 37px;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px 90px;
+}
+
+.graph  h3 {
+  font-size: 20px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: #b3c9c9;
+  line-height: 28px;
+  padding: 20px 90px;
+}
+
+.graph  ul li {
+  color: white;
+  font-size: 12px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  list-style-type: none;
+  padding: 12px 90px;
+}
+
+.graph button {
+  color: white;
+  background-color: #7b8d9e;
+  padding: 20px ;
+  border-radius: 10px;
+  justify-content: center;
+  display: block;
+}
+
+
+
